@@ -1,0 +1,49 @@
+<html>
+<head>
+
+	<title>★  Trendlee</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no">
+	<meta name="description" content="Partitos"/>
+	<link rel="stylesheet" type="text/css" href="style.css">
+    <script src="js/parallax.js"></script>
+	<script src="js/init.js"></script>
+
+</head>
+
+<body>
+
+<div class="logo">
+	<img src="img/logo.svg">
+</div>
+<!-- 
+<div class="kub">
+	<img src="img/kub.svg">
+</div> -->
+
+
+<div class="kub" id="scene" class="scene" data-hover-only="true" data-relative-input="true">
+    <div data-depth="1.00">
+        <img src="k1.png">
+    </div>
+    <div data-depth="0.40">
+        <img src="k2.png">
+    </div>
+    <div data-depth="0.10">
+        <img src="k3.png">
+    </div>
+</div>
+
+<div class="cs">coming soon</div>
+
+<script>
+var scene = document.getElementById('scene');
+var parallax = new Parallax(scene);
+document.getElementById('invert').onclick = function() {
+    parallax.invert(false, false);
+};
+
+</script>
+
+</body>
+
